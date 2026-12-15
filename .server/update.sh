@@ -1,7 +1,7 @@
 cd ~/creodias-stac-browser
 # Update the Browser
 git pull
-npm install
+npm ci
 # Build the Browser
 npm run build
 # Copy the built files to the Apache web server directory

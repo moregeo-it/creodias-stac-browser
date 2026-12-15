@@ -1,6 +1,6 @@
 const TITLE = "CREODIAS STAC API";
 export default {
-  catalogUrl: "https://stac.creodias.eu",
+  catalogUrl: "https://stac.creodias.eu/v1/",
   catalogTitle: TITLE,
   catalogTitleAfterImage: "STAC API",
   catalogImage: "https://creodias.eu/wp-content/themes/creodias/img/logo.svg",

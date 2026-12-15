@@ -51,7 +51,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.creodias.eu/collections/sentinel-2-l2a"
+                "href": "https://stac.creodias.eu/v1/collections/sentinel-2-l2a"
               }
             ]
           },
@@ -100,7 +100,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.creodias.eu/collections/sentinel-2-global-mosaics"
+                "href": "https://stac.creodias.eu/v1/collections/sentinel-2-global-mosaics"
               }
             ]
           },
@@ -149,7 +149,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.creodias.eu/collections/sentinel-1-grd"
+                "href": "https://stac.creodias.eu/v1/collections/sentinel-1-grd"
               }
             ]
           },
@@ -198,7 +198,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.creodias.eu/collections/sentinel-1-global-mosaics"
+                "href": "https://stac.creodias.eu/v1/collections/sentinel-1-global-mosaics"
               }
             ]
           },
@@ -247,7 +247,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.creodias.eu/collections/sentinel-1-slc"
+                "href": "https://stac.creodias.eu/v1/collections/sentinel-1-slc"
               }
             ]
           },
@@ -296,7 +296,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.creodias.eu/collections/sentinel-3-sl-2-frp-nrt"
+                "href": "https://stac.creodias.eu/v1/collections/sentinel-3-sl-2-frp-nrt"
               }
             ]
           },
@@ -345,15 +345,15 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.creodias.eu/collections/sentinel-3-sl-2-lst-ntc"
+                "href": "https://stac.creodias.eu/v1/collections/sentinel-3-sl-2-lst-ntc"
               }
             ]
           },
           {
             "type": "Collection",
             "stac_version": "1.1.0",
-            "id": "sentinel-5p-l2-so2-offl",
-            "title": "Sentinel-5P Level 2 Sulphur Dioxide (OFFL)",
+            "id": "sentinel-5p-l2-so2",
+            "title": "Sentinel-5P Level 2 Sulphur Dioxide",
             "description": "This Collection provides Sentinel-5P Level-2 SO2 products, which contains high-resolution imagery of atmospheric sulfur dioxide concentrations.",
             "license": "other",
             "extent": {
@@ -394,7 +394,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.creodias.eu/collections/sentinel-5p-l2-so2-offl"
+                "href": "https://stac.creodias.eu/v1/collections/sentinel-5p-l2-so2"
               }
             ]
           },
@@ -443,7 +443,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.creodias.eu/collections/clms_clcplus_lulucf-instance_europe_100m_yearly_v1"
+                "href": "https://stac.creodias.eu/v1/collections/clms_clcplus_lulucf-instance_europe_100m_yearly_v1"
               }
             ]
           },
@@ -492,7 +492,7 @@ export default {
               {
                 "rel": "self",
                 "type": "application/json",
-                "href": "https://stac.creodias.eu/collections/clms_ndvi_global_300m_10daily_v3_cog"
+                "href": "https://stac.creodias.eu/v1/collections/clms_ndvi_global_300m_10daily_v3_cog"
               }
             ]
           }
